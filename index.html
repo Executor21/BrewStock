@@ -95,11 +95,11 @@
     }
     .templates-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(3, 1fr);
       gap: 10px;
       margin-top: 12px;
     }
-    @media (max-width: 480px) {
+    @media (max-width: 600px) {
       .templates-grid {
         grid-template-columns: 1fr;
       }
@@ -248,12 +248,15 @@
         ⬇ Κατέβασμα εφαρμογής (.APK)
       </a>
 
-      <div class="templates-grid">
+<div class="templates-grid">
         <a class="btn-secondary" href="ΑΠΟΓΡΑΦΗ.xlsx" download>
           📊 ΑΠΟΓΡΑΦΗ.xlsx
         </a>
         <a class="btn-secondary" href="ΣΥΓΧΡΟΝΙΣΜΟΣ.xlsx" download>
           🔄 ΣΥΓΧΡΟΝΙΣΜΟΣ.xlsx
+        </a>
+        <a class="btn-secondary" href="ΛΙΣΤΑ.xlsx" download>
+          📋 ΛΙΣΤΕΣ.rar
         </a>
       </div>
 

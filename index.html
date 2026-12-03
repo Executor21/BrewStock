@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BrewStock — Λήψη εφαρμογής Android & Οδηγίες</title>
+  <title>BrewStock — Λήψη εφαρμογής Android &amp; Οδηγίες (v7.1.2)</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -238,17 +238,17 @@
     <main class="hero-card">
       <img src="logo.png" alt="Λογότυπο BrewStock" class="logo">
       <h1>BrewStock</h1>
-      <span class="badge">Android APK · Έκδοση 7.0.5 · Offline</span>
+      <span class="badge">Android APK · Έκδοση 7.1.2 · Offline</span>
       <p class="hero-desc">
-        Εφαρμογή απογραφής προϊόντων με τοπική αποθήκευση, σάρωση barcode/αριθμών
+        Εφαρμογή απογραφής προϊόντων με τοπική αποθήκευση, αναγνώριση αριθμού (ID) από κάμερα
         και συγχρονισμό Excel / CSV.
       </p>
 
-      <a class="btn-download" href="https://github.com/Executor21/BrewStock/releases/download/BrewStock/brewstock7.0.5.apk">
+      <a class="btn-download" href="https://github.com/Executor21/BrewStock/releases/download/BrewStock/brewstock7.1.2.apk">
         ⬇ Κατέβασμα εφαρμογής (.APK)
       </a>
 
-<div class="templates-grid">
+      <div class="templates-grid">
         <a class="btn-secondary" href="ΑΠΟΓΡΑΦΗ.xlsx" download>
           📊 ΑΠΟΓΡΑΦΗ
         </a>
@@ -268,93 +268,89 @@
       </div>
     </main>
 
-    <h2 class="section-title">📖 Αναλυτικός Οδηγός Χρήσης & <span>Screenshots</span></h2>
+    <h2 class="section-title">📖 Αναλυτικός Οδηγός Χρήσης &amp; <span>Screenshots</span></h2>
 
-    <!-- Βήμα 1: Εισαγωγή Αρχείου -->
+    <!-- Screenshot_1: Εισαγωγή Αρχείου -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
-        <img src="Screenshot_1.png" alt="Οθόνη Εισαγωγής Αρχείου">
+        <img src="Screenshot_1.png" alt="Οθόνη Εισαγωγής Αρχείου (.XLSX / .CSV)">
       </div>
       <div class="guide-content">
         <h3>1. Εισαγωγή Αρχείου (.XLSX / .CSV)</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
-            <div><strong>Καρτέλα CSV / Εισαγωγή:</strong> Η κεντρική ενότητα που αναλαμβάνει την ανάγνωση και επεξεργασία εξωτερικών αρχείων δεδομένων.</div>
+            <div><strong>Καρτέλα «Αρχεία»:</strong> Η ενότητα διαχείρισης εξωτερικών αρχείων, εξαγωγών, συγχρονισμού και βάσης δεδομένων.</div>
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Εισαγωγή από Excel (.xlsx):</strong> Κουμπί φόρτωσης αρχείου τύπου Excel, το οποίο αναγνωρίζει αυτόματα τις κεφαλίδες (ID, Barcode, Brand, Ομάδα, Περιγραφή κ.λπ.).</div>
+            <div><strong>Εισαγωγή από Excel (.xlsx):</strong> Φορτώνει αρχείο <code>.xlsx</code> (διατίθεται και <strong>Εισαγωγή από CSV (.csv)</strong>) αναγνωρίζοντας τις στήλες (<code>ID</code>, <code>BRAND</code>, <code>ΟΜΑΔΑ ΠΡΟΙΟΝΤΩΝ</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, <code>ΤΕΜΑΧΙΑ ΑΤΟΦΙΑΣ</code>, <code>ΤΕΜΑΧΙΑ ΣΕΙΡΑΣ</code>, <code>ΑΤΟΦΙΕΣ</code>, <code>ΣΕΙΡΕΣ</code>, <code>ΡΕΤΑΛΙΑ</code>, <code>ΣΥΝΟΛΟ</code> και προαιρετικά <code>ΚΑΤΑΣΤΑΣΗ</code>).</div>
           </li>
           <li>
             <span class="step-num">3</span>
-            <div><strong>Επιβεβαίωση και εισαγωγή:</strong> Ολοκληρώνει οριστικά την εισαγωγή των δεδομένων στη βάση μετά τον επιτυχή έλεγχο μορφής.</div>
+            <div><strong>Επιβεβαίωση και εισαγωγή:</strong> Εφαρμόζει οριστικά στην τοπική βάση τις εγγραφές που εμφανίζονται στον πίνακα «Έλεγχος εισαγωγής» (ενημερώνει όσα <code>ID</code> υπάρχουν και δημιουργεί νέα όσα δεν υπάρχουν).</div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Βήμα 2: Συγχρονισμός Δεδομένων -->
+    <!-- Screenshot_2: Συγχρονισμός Δεδομένων -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
-        <img src="Screenshot_2.png" alt="Οθόνη Συγχρονισμού Δεδομένων">
+        <img src="Screenshot_2.png" alt="Οθόνη Συγχρονισμού Δεδομένων (.XLSX / .CSV)">
       </div>
       <div class="guide-content">
-        <h3>2. Συγχρονισμός Δεδομένων</h3>
+        <h3>2. Συγχρονισμός Δεδομένων (.XLSX / .CSV)</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
-            <div><strong>Συγχρονισμός με Excel (.xlsx):</strong> Λειτουργία σύγκρισης της υπάρχουσας βάσης με ένα νέο αρχείο για τον εντοπισμό αλλαγών.</div>
+            <div><strong>Συγχρονισμός με Excel (.xlsx):</strong> Συγκρίνει τη βάση της συσκευής με αρχείο <code>.xlsx</code> (διατίθεται και <strong>Συγχρονισμός με CSV (.csv)</strong>) με βάση τη στήλη <code>ID</code>.</div>
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Πίνακας ελέγχου (Προεπισκόπηση):</strong> Δείχνει αναλυτικά ποιες εγγραφές θα προστεθούν ως <em>Νέα ενεργά</em>, ποιες παραμένουν ενεργές και ποιες θα <em>απενεργοποιηθούν και μηδενιστούν</em>.</div>
+            <div><strong>Πίνακας ελέγχου συγχρονισμού:</strong> Εμφανίζει τη σύνοψη και τις εγγραφές προς επεξεργασία (<em>Νέα ενεργά</em>, <em>Ενεργοποίηση</em> υπαρχόντων, <em>Απενεργοποίηση &amp; μηδενισμός</em> όσων λείπουν από το αρχείο, καθώς και όσα παραμένουν ενεργά ή ανενεργά/μηδενικά).</div>
           </li>
           <li>
             <span class="step-num">3</span>
-            <div><strong>Εφαρμογή συγχρονισμού:</strong> Εκτελεί και αποθηκεύει επίσημα τις αλλαγές που προέκυψαν από τη διαδικασία συγχρονισμού.</div>
+            <div><strong>Εφαρμογή συγχρονισμού:</strong> Καταχωρίζει και αποθηκεύει όλες τις αλλαγές που προέκυψαν από τον έλεγχο συγχρονισμού.</div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Βήμα 3: Κύρια Απογραφή & Φίλτρα -->
+    <!-- Screenshot_3: Κύρια Απογραφή & Φίλτρα -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
         <img src="Screenshot_3.png" alt="Οθόνη Κύριας Απογραφής και Φίλτρων">
       </div>
       <div class="guide-content">
-        <h3>3. Κύρια Απογραφή & Φίλτρα</h3>
+        <h3>3. Κύρια Απογραφή &amp; Φίλτρα</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
-            <div><strong>Σάρωση / Αναζήτηση:</strong> Πεδίο ταχείας εισαγωγής ή σάρωσης (με χρήση κάμερας Barcode ή αριθμητικής πληκτρολόγησης).</div>
+            <div><strong>Αναζήτηση (ID ή περιγραφή):</strong> Πεδίο αναζήτησης προϊόντος με κουμπί εναλλαγής πληκτρολογίου (<code>ABC</code> / <code>123</code>) και κουμπί κάμερας (<code>📷</code>) για ανάγνωση αριθμού (ID) από κάμερα.</div>
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Φίλτρα Brand, Ομάδων & Κατάστασης:</strong> Αναπτυσσόμενα μενού περιορισμού της λίστας ανάλογα με την εταιρεία, την κατηγορία ή την κατάσταση του προϊόντος.</div>
+            <div><strong>Φίλτρα Brand, Ομάδα προϊόντων &amp; Κατάσταση προϊόντων:</strong> Επιλογές φιλτραρίσματος της λίστας ανά brand, ομάδα προϊόντων ή κατάσταση (<em>Όλα</em>, <em>Μόνο ενεργά</em>, <em>Μόνο ανενεργά</em>).</div>
           </li>
           <li>
             <span class="step-num">3</span>
-            <div><strong>Ειδικά φίλτρα απογραφής:</strong> Επιλογές γρήγορης απόκρυψης ή προβολής συγκεκριμένων ομάδων (π.χ. Bacardi & Kena).</div>
+            <div><strong>Φίλτρο ομάδων (Picking / Bacardi / KENA):</strong> Γρήγορα checkboxes για φιλτράρισμα σε συγκεκριμένες ομάδες απογραφής.</div>
           </li>
           <li>
             <span class="step-num">4</span>
-            <div><strong>Καθαρισμός φίλτρων:</strong> Επαναφέρει την προβολή στην αρχική πλήρη λίστα.</div>
+            <div><strong>Καθαρισμός φίλτρων (🧹):</strong> Μηδενίζει την αναζήτηση και όλα τα φίλτρα της απογραφής.</div>
           </li>
           <li>
             <span class="step-num">5</span>
-            <div><strong>Διαχείριση σειράς (.txt):</strong> Εργαλεία επαναφοράς σειράς σε ID, εξαγωγής ή φόρτωσης της σειράς καταμετρήσεων.</div>
-          </li>
-          <li>
-            <span class="step-num">6</span>
-            <div><strong>Μηδενισμός απογραφής:</strong> Μαζική επαναφορά των μετρήσεων όλων των προϊόντων στο μηδέν.</div>
+            <div><strong>Διαχείριση σειράς (.txt):</strong> Κουμπιά για <em>Επαναφορά σειράς σε ID</em>, <em>Εξαγωγή σειράς (.txt)</em> και <em>Φόρτωση σειράς (.txt)</em>.</div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Βήμα 4: Διαχείριση Προϊόντων -->
+    <!-- Screenshot_4: Διαχείριση Προϊόντων -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
         <img src="Screenshot_4.png" alt="Οθόνη Διαχείρισης Προϊόντων">
@@ -364,38 +360,66 @@
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
-            <div><strong>+ Νέο προϊόν:</strong> Δίνει τη δυνατότητα δημιουργίας και προσθήκης νέας καταχώρισης απευθείας στη βάση δεδομένων της εφαρμογής.</div>
+            <div><strong>+ Νέο προϊόν:</strong> Ανοίγει τη φόρμα καταχώρισης νέου προϊόντος στη βάση δεδομένων (δίπλα υπάρχει και το <em>Πίσω στην απογραφή</em>).</div>
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Πεδίο αναζήτησης:</strong> Επιτρέπει την άμεση ανεύρεση προϊόντων πληκτρολογώντας κριτήρια όπως <strong>ID, barcode ή περιγραφή</strong>.</div>
+            <div><strong>Αναζήτηση προϊόντων &amp; φίλτρα:</strong> Πεδίο αναζήτησης (με εναλλαγή <code>ABC</code>/<code>123</code> και κάμερα <code>📷</code>), φίλτρα <em>Brand</em>, <em>Ομάδα προϊόντων</em>, <em>Κατάσταση</em>, μαζικές επιλογές <em>✔ Όλα ενεργά</em> / <em>✖ Όλα ανενεργά</em> και κουμπί καθαρισμού φίλτρων (<code>🧹</code>).</div>
           </li>
           <li>
             <span class="step-num">3</span>
-            <div><strong>Επεξεργασία (Επεξ.):</strong> Κουμπί δίπλα από κάθε προϊόν για την τροποποίηση των στοιχείων του.</div>
+            <div><strong>Επεξ. (Επεξεργασία):</strong> Κουμπί σε κάθε εγγραφή προϊόντος για πλήρη επεξεργασία των πεδίων του ή διαγραφή του.</div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Βήμα 5: Εξαγωγή Δεδομένων -->
+    <!-- Screenshot_5: Εξαγωγή Αρχείου -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
-        <img src="Screenshot_5.png" alt="Οθόνη Εξαγωγής Δεδομένων">
+        <img src="Screenshot_5.png" alt="Οθόνη Εξαγωγής Αρχείου">
       </div>
       <div class="guide-content">
-        <h3>5. Εξαγωγή Δεδομένων</h3>
+        <h3>5. Εξαγωγή Αρχείου</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
-            <div><strong>Εξαγωγή ενεργών εγγραφών (.xlsx):</strong> Δημιουργεί και αποθηκεύει αρχείο Excel που περιέχει αποκλειστικά τα ενεργά προϊόντα και τα βασικά πεδία τους (ID, Περιγραφή, Ατόφιες, Ρετάλια). Διατίθεται επίσης εξαγωγή σε μορφή CSV ή εξαγωγή όλων των στηλών.</div>
+            <div><strong>Όνομα αρχείου εξαγωγής:</strong> Προαιρετικό πεδίο ονομασίας αρχείου που ισχύει για όλες τις εξαγωγές (αν μείνει κενό, δημιουργείται αυτόματο όνομα με ημερομηνία).</div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div><strong>Εξαγωγή όλων των στηλών (.xlsx / .csv):</strong> Εξάγει όλα τα προϊόντα (ενεργά και ανενεργά) με όλες τις στήλες σε μορφή <code>.xlsx</code> ή <code>.csv</code>.</div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div><strong>Εξαγωγή ενεργών εγγραφών (.xlsx / .csv):</strong> Εξάγει μόνο τα ενεργά προϊόντα με τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, <code>ΑΤΟΦΙΕΣ</code> και <code>ΡΕΤΑΛΙΑ</code> σε μορφή <code>.xlsx</code> ή <code>.csv</code>.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Screenshot_6: Διαχείριση Βάσης -->
+    <section class="guide-card">
+      <div class="screenshot-wrapper">
+        <img src="Screenshot_6.png" alt="Οθόνη Διαχείρισης Βάσης Δεδομένων">
+      </div>
+      <div class="guide-content">
+        <h3>6. Διαχείριση Βάσης Δεδομένων</h3>
+        <ul class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <div><strong>Μηδενισμός απογραφής όλων των προϊόντων:</strong> Μηδενίζει τις ποσότητες (<code>ΑΤΟΦΙΕΣ</code>, <code>ΣΕΙΡΕΣ</code>, <code>ΡΕΤΑΛΙΑ</code>) σε όλα τα προϊόντα της βάσης, διατηρώντας τα υπόλοιπα στοιχεία τους.</div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div><strong>Αποσύνδεση βάσης (κενή βάση):</strong> Διαγράφει/αποσυνδέει τα δεδομένα της τρέχουσας βάσης ώστε η εφαρμογή να μείνει εντελώς κενή (0 προϊόντα).</div>
           </li>
         </ul>
       </div>
     </section>
 
     <footer>
-      BrewStock · Εφαρμογή Απογραφής Android
+      BrewStock v7.1.2 · Εφαρμογή Απογραφής Android
     </footer>
   </div>
 </body>

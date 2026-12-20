@@ -225,6 +225,21 @@
     .step-list strong {
       color: var(--text);
     }
+    .guide-card.wide {
+      grid-template-columns: 1fr;
+    }
+    .guide-card.wide .screenshot-wrapper img {
+      max-width: 660px;
+    }
+    .tool-box {
+      margin-top: 14px;
+      text-align: left;
+    }
+    .tool-box p {
+      margin: 8px 2px 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
     footer {
       text-align: center;
       color: var(--muted);
@@ -260,6 +275,13 @@
         <a class="btn-secondary" href="ΛΙΣΤΕΣ.rar" download>
           📋 ΛΙΣΤΕΣ
         </a>
+      </div>
+
+      <div class="tool-box">
+        <a class="btn-secondary" href="BrewStock-Mergexcel.zip" download>
+          🖥️ BrewStock Mergexcel (Windows)
+        </a>
+        <p>Πρόγραμμα για υπολογιστή που ενώνει 2 ή περισσότερα αρχεία απογραφής (π.χ. ΑΤΟΦΙΕΣ και PICKING) σε ένα Excel, με έλεγχο ότι τα ID είναι ίδια. Τρέχει σε Windows XP έως 11, χωρίς εγκατάσταση. <a href="#mergexcel" style="color:#5eead4">Οδηγίες ↓</a></p>
       </div>
 
       <div class="note">
@@ -487,6 +509,54 @@
           <li><span class="step-num">!</span><div><strong>Επικεφαλίδες Excel:</strong> χρησιμοποίησε τα αρχεία <code>ΑΠΟΓΡΑΦΗ</code> και <code>ΣΥΓΧΡΟΝΙΣΜΟΣ</code> ως πρότυπο και μην αλλάζεις τα ονόματα των στηλών (<code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>…).</div></li>
           <li><span class="step-num">!</span><div><strong>Δεν βρίσκεις ένα προϊόν;</strong> Πάτα το <code>🧹</code> και βεβαιώσου ότι η κατάσταση είναι «Όλα». Ίσως είναι ανενεργό ή κάποιο φίλτρο είναι ενεργό.</div></li>
           <li><span class="step-num">!</span><div><strong>Γρήγορη καταμέτρηση:</strong> γράψε ολόκληρο το <code>ID</code> ή διάβασέ το με την κάμερα <code>📷</code>. Ανοίγει αμέσως το παράθυρο ποσότητας.</div></li>
+        </ul>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="mergexcel">🖥️ BrewStock <span>Mergexcel</span> (Windows)</h2>
+
+    <section class="guide-card wide">
+      <div class="screenshot-wrapper">
+        <img src="Mergexcel_1.png" alt="Το κεντρικό παράθυρο του BrewStock Mergexcel">
+      </div>
+      <div class="guide-content">
+        <h3>1. Ένωση αρχείων</h3>
+        <ul class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <div><strong>Κατέβασμα:</strong> Κατέβασε το <code>BrewStock-Mergexcel.zip</code>, κάνε δεξί κλικ › «Εξαγωγή όλων» και άνοιξε το <code>BrewStock Mergexcel.exe</code>. Δεν χρειάζεται εγκατάσταση, .NET ή Java. Τρέχει σε Windows XP, Vista, 7, 8, 10 και 11 (32 και 64 bit). Αν εμφανιστεί το μήνυμα «Τα Windows προστάτευσαν τον υπολογιστή σας», πάτα «Περισσότερες πληροφορίες» › «Εκτέλεση οπωσδήποτε».</div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div><strong>Προσθήκη αρχείων:</strong> Σύρε μέσα στο παράθυρο τα αρχεία Excel (<code>.xlsx</code>) ή πάτα <em>Προσθήκη...</em>. Κάθε αρχείο πρέπει να έχει τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, <code>ΑΤΟΦΙΕΣ</code>, <code>ΡΕΤΑΛΙΑ</code>.</div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div><strong>Σειρά και ονόματα:</strong> Με <em>Πάνω</em> / <em>Κάτω</em> αλλάζεις τη σειρά των αρχείων. Το όνομα στήλης βγαίνει από το όνομα του αρχείου (π.χ. <code>ATOFIES</code>, <code>PICKING</code>) και μπορείς να το αλλάξεις στο πεδίο «Όνομα στήλης».</div>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <div><strong>Αποθήκευση:</strong> Πάτα <em>Έλεγχος, ένωση και αποθήκευση</em> και διάλεξε πού θα αποθηκευτεί. Το αρχείο έχει τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, μετά τις <code>ΑΤΟΦΙΕΣ</code> κάθε αρχείου και μετά τα <code>ΡΕΤΑΛΙΑ</code> κάθε αρχείου.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="guide-card wide">
+      <div class="screenshot-wrapper">
+        <img src="Mergexcel_2.png" alt="Προειδοποίηση όταν τα ID δεν είναι ίδια">
+      </div>
+      <div class="guide-content">
+        <h3>2. Έλεγχος ID</h3>
+        <ul class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <div><strong>Ίδια ID:</strong> Πριν από την ένωση, το πρόγραμμα ελέγχει ότι όλα τα αρχεία έχουν τα ίδια <code>ID</code> και τις ίδιες περιγραφές.</div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div><strong>Αν βρει διαφορές:</strong> Δείχνει ποια προϊόντα λείπουν από κάθε αρχείο ή έχουν άλλη περιγραφή. Πάτα <em>Όχι</em> για να διορθώσεις τα αρχεία, ή <em>Ναι</em> για να γίνει η ένωση με βάση το ID.</div>
+          </li>
         </ul>
       </div>
     </section>

@@ -1,0 +1,28 @@
+#pragma code_page(65001)
+#include <windows.h>
+1 ICON "app.ico"
+1 RT_MANIFEST "app.manifest"
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x4
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040804B0"
+    BEGIN
+      VALUE "CompanyName", "BrewStock"
+      VALUE "FileDescription", "BrewStock Mergexcel"
+      VALUE "FileVersion", "1.0.0"
+      VALUE "InternalName", "BrewStock Mergexcel"
+      VALUE "OriginalFilename", "BrewStock Mergexcel.exe"
+      VALUE "ProductName", "BrewStock Mergexcel"
+      VALUE "ProductVersion", "1.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0408, 1200
+  END
+END

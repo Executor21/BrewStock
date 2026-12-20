@@ -235,6 +235,14 @@
       margin-top: 14px;
       text-align: left;
     }
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    @media (max-width: 600px) {
+      .tools-grid { grid-template-columns: 1fr; }
+    }
     .tool-box p {
       margin: 8px 2px 0;
       font-size: 0.85rem;
@@ -278,10 +286,15 @@
       </div>
 
       <div class="tool-box">
-        <a class="btn-secondary" href="BrewStock-Mergexcel.zip" download>
-          🖥️ BrewStock Mergexcel (Windows)
-        </a>
-        <p>Πρόγραμμα για υπολογιστή που ενώνει 2 ή περισσότερα αρχεία απογραφής (π.χ. ΑΤΟΦΙΕΣ και PICKING) σε ένα Excel, με έλεγχο ότι τα ID είναι ίδια. Τρέχει σε Windows XP έως 11, χωρίς εγκατάσταση. <a href="#mergexcel" style="color:#5eead4">Οδηγίες ↓</a></p>
+        <div class="tools-grid">
+          <a class="btn-secondary" href="BrewStock-Mergexcel.zip" download>
+            🖥️ BrewStock Mergexcel (Windows)
+          </a>
+          <a class="btn-secondary" href="BrewStock-Mergexcel-HTML.zip" download>
+            🌐 BrewStock Mergexcel (HTML)
+          </a>
+        </div>
+        <p>Πρόγραμμα για υπολογιστή που ενώνει 2 ή περισσότερα αρχεία απογραφής (π.χ. ΑΤΟΦΙΕΣ και PICKING) σε ένα Excel, με έλεγχο ότι τα ID είναι ίδια. Τρέχει σε Windows XP έως 11, χωρίς εγκατάσταση. Η έκδοση HTML κάνει ακριβώς το ίδιο και ανοίγει στον browser, αν τα Windows ή το antivirus μπλοκάρουν το .exe. <a href="#mergexcel" style="color:#5eead4">Οδηγίες ↓</a></p>
       </div>
 
       <div class="note">
@@ -528,14 +541,18 @@
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Προσθήκη αρχείων:</strong> Σύρε μέσα στο παράθυρο τα αρχεία Excel (<code>.xlsx</code>) ή πάτα <em>Προσθήκη...</em>. Κάθε αρχείο πρέπει να έχει τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, <code>ΑΤΟΦΙΕΣ</code>, <code>ΡΕΤΑΛΙΑ</code>.</div>
+            <div><strong>Έκδοση HTML:</strong> Αν τα Windows ή το antivirus δεν αφήνουν το <code>.exe</code> να ανοίξει, κατέβασε το <code>BrewStock-Mergexcel-HTML.zip</code>, κάνε εξαγωγή και άνοιξε το <code>BrewStock Mergexcel.html</code> με διπλό κλικ (Chrome, Edge ή Firefox). Κάνει ακριβώς τα ίδια, με τον ίδιο έλεγχο ID. Το αρχείο αποθηκεύεται στα «Λήψεις».</div>
           </li>
           <li>
             <span class="step-num">3</span>
-            <div><strong>Σειρά και ονόματα:</strong> Με <em>Πάνω</em> / <em>Κάτω</em> αλλάζεις τη σειρά των αρχείων. Το όνομα στήλης βγαίνει από το όνομα του αρχείου (π.χ. <code>ATOFIES</code>, <code>PICKING</code>) και μπορείς να το αλλάξεις στο πεδίο «Όνομα στήλης».</div>
+            <div><strong>Προσθήκη αρχείων:</strong> Σύρε μέσα στο παράθυρο τα αρχεία Excel (<code>.xlsx</code>) ή πάτα <em>Προσθήκη...</em>. Κάθε αρχείο πρέπει να έχει τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, <code>ΑΤΟΦΙΕΣ</code>, <code>ΡΕΤΑΛΙΑ</code>.</div>
           </li>
           <li>
             <span class="step-num">4</span>
+            <div><strong>Σειρά και ονόματα:</strong> Με <em>Πάνω</em> / <em>Κάτω</em> αλλάζεις τη σειρά των αρχείων. Το όνομα στήλης βγαίνει από το όνομα του αρχείου (π.χ. <code>ATOFIES</code>, <code>PICKING</code>) και μπορείς να το αλλάξεις στο πεδίο «Όνομα στήλης».</div>
+          </li>
+          <li>
+            <span class="step-num">5</span>
             <div><strong>Αποθήκευση:</strong> Πάτα <em>Έλεγχος, ένωση και αποθήκευση</em> και διάλεξε πού θα αποθηκευτεί. Το αρχείο έχει τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, μετά τις <code>ΑΤΟΦΙΕΣ</code> κάθε αρχείου και μετά τα <code>ΡΕΤΑΛΙΑ</code> κάθε αρχείου.</div>
           </li>
         </ul>

@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BrewStock — Λήψη εφαρμογής Android &amp; Οδηγίες (v7.1.3)</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <title>BrewStock — Λήψη εφαρμογής Android &amp; Οδηγίες (v7.1.6)</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -238,13 +240,13 @@
     <main class="hero-card">
       <img src="logo.png" alt="Λογότυπο BrewStock" class="logo">
       <h1>BrewStock</h1>
-      <span class="badge">Android APK · Έκδοση 7.1.3 · Offline</span>
+      <span class="badge">Android APK · Έκδοση 7.1.6 · Offline</span>
       <p class="hero-desc">
         Εφαρμογή απογραφής προϊόντων με τοπική αποθήκευση, αναγνώριση αριθμού (ID) από κάμερα
         και συγχρονισμό Excel / CSV.
       </p>
 
-      <a class="btn-download" href="https://github.com/Executor21/BrewStock/releases/download/BrewStock/brewstock7.1.3.apk">
+      <a class="btn-download" href="https://github.com/Executor21/BrewStock/releases/download/BrewStock/BrewStock7.1.6.apk">
         ⬇ Κατέβασμα εφαρμογής (.APK)
       </a>
 
@@ -270,7 +272,6 @@
 
     <h2 class="section-title">📖 Αναλυτικός Οδηγός Χρήσης &amp; <span>Screenshots</span></h2>
 
-    <!-- Screenshot_1: Εισαγωγή Αρχείου -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
         <img src="Screenshot_1.png" alt="Οθόνη Εισαγωγής Αρχείου (.XLSX / .CSV)">
@@ -294,7 +295,6 @@
       </div>
     </section>
 
-    <!-- Screenshot_2: Συγχρονισμός Δεδομένων -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
         <img src="Screenshot_2.png" alt="Οθόνη Συγχρονισμού Δεδομένων (.XLSX / .CSV)">
@@ -314,11 +314,14 @@
             <span class="step-num">3</span>
             <div><strong>Εφαρμογή συγχρονισμού:</strong> Καταχωρίζει και αποθηκεύει όλες τις αλλαγές που προέκυψαν από τον έλεγχο συγχρονισμού.</div>
           </li>
+          <li>
+            <span class="step-num">4</span>
+            <div><strong>Ποσότητες ανενεργών:</strong> Αν έχεις βάλει ποσότητα σε ανενεργό προϊόν, παραμένει καταχωρισμένη και την ξαναβρίσκεις αν το προϊόν ενεργοποιηθεί αργότερα.</div>
+          </li>
         </ul>
       </div>
     </section>
 
-    <!-- Screenshot_3: Κύρια Απογραφή & Φίλτρα -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
         <img src="Screenshot_3.png" alt="Οθόνη Κύριας Απογραφής και Φίλτρων">
@@ -332,31 +335,84 @@
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Φίλτρα Brand, Ομάδα προϊόντων &amp; Κατάσταση προϊόντων:</strong> Επιλογές φιλτραρίσματος της λίστας ανά brand, ομάδα προϊόντων ή κατάσταση (<em>Όλα</em>, <em>Μόνο ενεργά</em>, <em>Μόνο ανενεργά</em>).</div>
+            <div><strong>Αυτόματο άνοιγμα:</strong> Αν γράψεις ένα <code>ID</code> ολόκληρο και ακριβές, ανοίγει αμέσως το παράθυρο ποσότητας, χωρίς να πατήσεις το προϊόν.</div>
           </li>
           <li>
             <span class="step-num">3</span>
-            <div><strong>Φίλτρο ομάδων (Picking / Bacardi / KENA):</strong> Γρήγορα checkboxes για φιλτράρισμα σε συγκεκριμένες ομάδες απογραφής.</div>
+            <div><strong>Φίλτρα Brand &amp; Ομάδα προϊόντων:</strong> Δίπλα-δίπλα, για φιλτράρισμα της λίστας ανά brand ή ομάδα.</div>
           </li>
           <li>
             <span class="step-num">4</span>
-            <div><strong>Καθαρισμός φίλτρων (🧹):</strong> Μηδενίζει την αναζήτηση και όλα τα φίλτρα της απογραφής.</div>
+            <div><strong>Κατάσταση προϊόντων:</strong> Κουτάκια επιλογής <em>Όλα</em>, <em>Ενεργά</em>, <em>Ανενεργά</em>. Ακριβώς η ίδια επιλογή υπάρχει και στην καρτέλα «Προϊόντα».</div>
           </li>
           <li>
             <span class="step-num">5</span>
-            <div><strong>Διαχείριση σειράς (.txt):</strong> Κουμπιά για <em>Επαναφορά σειράς σε ID</em>, <em>Εξαγωγή σειράς (.txt)</em> και <em>Φόρτωση σειράς (.txt)</em>.</div>
+            <div><strong>Φίλτρο ομάδων (Picking / Bacardi / KENA):</strong> Γρήγορα checkboxes για φιλτράρισμα σε συγκεκριμένες ομάδες απογραφής.</div>
+          </li>
+          <li>
+            <span class="step-num">6</span>
+            <div><strong>Καθαρισμός φίλτρων (🧹):</strong> Μηδενίζει την αναζήτηση και όλα τα φίλτρα της απογραφής.</div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Screenshot_4: Διαχείριση Προϊόντων -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
-        <img src="Screenshot_4.png" alt="Οθόνη Διαχείρισης Προϊόντων">
+        <img src="Screenshot_4.png" alt="Οθόνη Καταχώρισης Ποσότητας">
       </div>
       <div class="guide-content">
-        <h3>4. Διαχείριση Προϊόντων</h3>
+        <h3>4. Καταχώριση Ποσότητας</h3>
+        <ul class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <div><strong>Πάτημα στο προϊόν:</strong> Ανοίγει το παράθυρο με το <code>ID</code> και την περιγραφή του προϊόντος.</div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div><strong>ΑΤΟΦΙΕΣ, ΣΕΙΡΕΣ, ΡΕΤΑΛΙΑ:</strong> Γράψε την ποσότητα ή χρησιμοποίησε τα κουμπιά <code>+</code> και <code>−</code>. Το <strong>ΣΥΝΟΛΟ ΤΕΜ.</strong> υπολογίζεται αυτόματα.</div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div><strong>✔ / ✕:</strong> Το ✔ αποθηκεύει την ποσότητα· το ✕ κλείνει το παράθυρο.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="guide-card">
+      <div class="screenshot-wrapper">
+        <img src="Screenshot_5.png" alt="Οθόνη Μετακίνησης Προϊόντος στη Θέση Χ">
+      </div>
+      <div class="guide-content">
+        <h3>5. Θέση Προϊόντος &amp; Σειρά</h3>
+        <ul class="step-list">
+          <li>
+            <span class="step-num">1</span>
+            <div><strong>Θέση (#N):</strong> Κάθε προϊόν στη λίστα δείχνει τη θέση του (<code>#1</code>, <code>#2</code>, <code>#3</code>…) πριν από το ID.</div>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <div><strong>Μετακίνηση στη θέση Χ:</strong> Με το κουμπί <code>⇅</code> γράφεις τη νέα θέση και πατάς <em>Μετακίνηση στη θέση Χ</em>. Μπορείς επίσης να σύρεις το προϊόν από τις τελείες <code>⋮⋮</code>.</div>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <div><strong>Εξαγωγή σειράς (.txt):</strong> Σώζει τη σειρά σε μορφή <code>ID Περιγραφή</code>, ώστε να βλέπεις ποιο προϊόν είναι ποιο. Η <em>Φόρτωση σειράς (.txt)</em> τη διαβάζει ξανά και η περιγραφή δεν επηρεάζει τη φόρτωση.</div>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <div><strong>Επαναφορά σειράς σε ID:</strong> Γυρίζει τη λίστα στην αρχική ταξινόμηση.</div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="guide-card">
+      <div class="screenshot-wrapper">
+        <img src="Screenshot_6.png" alt="Οθόνη Διαχείρισης Προϊόντων">
+      </div>
+      <div class="guide-content">
+        <h3>6. Διαχείριση Προϊόντων</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
@@ -374,13 +430,12 @@
       </div>
     </section>
 
-    <!-- Screenshot_5: Εξαγωγή Αρχείου -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
-        <img src="Screenshot_5.png" alt="Οθόνη Εξαγωγής Αρχείου">
+        <img src="Screenshot_7.png" alt="Οθόνη Εξαγωγής Αρχείου">
       </div>
       <div class="guide-content">
-        <h3>5. Εξαγωγή Αρχείου</h3>
+        <h3>7. Εξαγωγή Αρχείου</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
@@ -388,23 +443,26 @@
           </li>
           <li>
             <span class="step-num">2</span>
-            <div><strong>Εξαγωγή όλων των στηλών (.xlsx / .csv):</strong> Εξάγει όλα τα προϊόντα (ενεργά και ανενεργά) με όλες τις στήλες σε μορφή <code>.xlsx</code> ή <code>.csv</code>.</div>
+            <div><strong>Κουμπιά ονόματος:</strong> Τα <code>DATE</code>, <code>ΑΠΟΓΡΑΦΗ</code>, <code>PICKING</code>, <code>ΑΤΟΦΙΕΣ</code>, <code>BACARDI</code>, <code>KENA</code> προσθέτουν τη λέξη στο όνομα με παύλα (π.χ. <code>21-12-2026-ΑΠΟΓΡΑΦΗ-PICKING</code>). Το <code>DATE</code> βάζει τη σημερινή ημερομηνία σε μορφή ΗΗ-ΜΜ-ΕΕΕΕ και το <code>✕</code> καθαρίζει το όνομα.</div>
           </li>
           <li>
             <span class="step-num">3</span>
+            <div><strong>Εξαγωγή όλων των στηλών (.xlsx / .csv):</strong> Εξάγει όλα τα προϊόντα (ενεργά και ανενεργά) με όλες τις στήλες σε μορφή <code>.xlsx</code> ή <code>.csv</code>.</div>
+          </li>
+          <li>
+            <span class="step-num">4</span>
             <div><strong>Εξαγωγή ενεργών εγγραφών (.xlsx / .csv):</strong> Εξάγει μόνο τα ενεργά προϊόντα με τις στήλες <code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>, <code>ΑΤΟΦΙΕΣ</code> και <code>ΡΕΤΑΛΙΑ</code> σε μορφή <code>.xlsx</code> ή <code>.csv</code>.</div>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Screenshot_6: Διαχείριση Βάσης -->
     <section class="guide-card">
       <div class="screenshot-wrapper">
-        <img src="Screenshot_6.png" alt="Οθόνη Διαχείρισης Βάσης Δεδομένων">
+        <img src="Screenshot_8.png" alt="Οθόνη Διαχείρισης Βάσης Δεδομένων">
       </div>
       <div class="guide-content">
-        <h3>6. Διαχείριση Βάσης Δεδομένων</h3>
+        <h3>8. Διαχείριση Βάσης Δεδομένων</h3>
         <ul class="step-list">
           <li>
             <span class="step-num">1</span>
@@ -418,8 +476,23 @@
       </div>
     </section>
 
+    <h2 class="section-title">⭐ Σημαντικές <span>Συμβουλές</span></h2>
+    <section class="guide-card" style="grid-template-columns:1fr">
+      <div class="guide-content">
+        <ul class="step-list">
+          <li><span class="step-num">!</span><div><strong>Τα δεδομένα μένουν στη συσκευή σου.</strong> Δεν υπάρχει cloud ούτε αυτόματο αντίγραφο. Αν διαγράψεις την εφαρμογή ή τα δεδομένα της, χάνονται.</div></li>
+          <li><span class="step-num">!</span><div><strong>Κάνε αντίγραφο ασφαλείας συχνά:</strong> στο τέλος κάθε βάρδιας ή απογραφής πάτα <em>Εξαγωγή όλων των στηλών (.xlsx)</em> και κράτα το αρχείο έξω από το κινητό (email, Drive, υπολογιστής). Το ίδιο πριν από κάθε ενημέρωση της εφαρμογής.</div></li>
+          <li><span class="step-num">!</span><div><strong>Πριν από νέα απογραφή:</strong> κάνε πρώτα εξαγωγή και μετά <em>Μηδενισμό</em>. Ο μηδενισμός δεν αναιρείται.</div></li>
+          <li><span class="step-num">!</span><div><strong>Συγχρονισμός με προσοχή:</strong> όσα προϊόντα λείπουν από το αρχείο γίνονται ανενεργά και μηδενίζονται. Διάβασε τον <em>Έλεγχο συγχρονισμού</em> πριν πατήσεις <em>Εφαρμογή συγχρονισμού</em>.</div></li>
+          <li><span class="step-num">!</span><div><strong>Επικεφαλίδες Excel:</strong> χρησιμοποίησε τα αρχεία <code>ΑΠΟΓΡΑΦΗ</code> και <code>ΣΥΓΧΡΟΝΙΣΜΟΣ</code> ως πρότυπο και μην αλλάζεις τα ονόματα των στηλών (<code>ID</code>, <code>ΠΕΡΙΓΡΑΦΗ</code>…).</div></li>
+          <li><span class="step-num">!</span><div><strong>Δεν βρίσκεις ένα προϊόν;</strong> Πάτα το <code>🧹</code> και βεβαιώσου ότι η κατάσταση είναι «Όλα». Ίσως είναι ανενεργό ή κάποιο φίλτρο είναι ενεργό.</div></li>
+          <li><span class="step-num">!</span><div><strong>Γρήγορη καταμέτρηση:</strong> γράψε ολόκληρο το <code>ID</code> ή διάβασέ το με την κάμερα <code>📷</code>. Ανοίγει αμέσως το παράθυρο ποσότητας.</div></li>
+        </ul>
+      </div>
+    </section>
+
     <footer>
-      BrewStock v7.1.3 · Εφαρμογή Απογραφής Android
+      BrewStock v7.1.6 · Εφαρμογή Απογραφής Android
     </footer>
   </div>
 </body>
